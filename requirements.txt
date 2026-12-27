@@ -1,0 +1,6 @@
+langgraph==0.3.34
+pydantic-ai-slim[openai]==0.3.7
+fastapi==0.115.12
+uvicorn==0.34.2
+python-dotenv==1.1.0
+
